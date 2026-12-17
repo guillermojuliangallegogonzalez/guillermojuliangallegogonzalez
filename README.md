@@ -22,10 +22,16 @@ En [**guillermogallego.dev**](https://www.guillermogallego.dev) hay cuatro proye
 - [**Pizarra sin conexión**](https://www.guillermogallego.dev/proyectos/pizarra/). Dos personas dibujan a la vez, se corta la red y, al volver, los trazos encajan sin perder nada.
 - [**Océano en la GPU**](https://www.guillermogallego.dev/proyectos/oceano/). Hasta un millón de partículas simuladas en la tarjeta gráfica, que responden a tu mano.
 
+Y en GitHub hay otros tres, uno por cada capa con la que trabajo:
+
+- [**Grafo de señales**](https://github.com/guillermojuliangallegogonzalez/grafo-de-senales), en Angular. Dibuja en vivo qué señales se recalculan con cada cambio y cuáles no. [Pruébalo](https://guillermojuliangallegogonzalez.github.io/grafo-de-senales/).
+- [**La última entrada**](https://github.com/guillermojuliangallegogonzalez/ultima-entrada), en Spring Boot y PostgreSQL. Mil personas compran cien entradas a la vez. Sin control se venden mil; el proyecto compara seis formas de hacerlo y enseña cuáles venden cien exactas.
+- [**Revisor de PL/SQL**](https://github.com/guillermojuliangallegogonzalez/revisor-plsql). Encuentra doce fallos y malas prácticas que Oracle compila sin quejarse, como un `WHERE id = id` que borra la tabla entera. [Pruébalo](https://guillermojuliangallegogonzalez.github.io/revisor-plsql/).
+
 ## Con qué trabajo
 
 **Cada día en Minsait:** Angular, AngularJS, TypeScript, Spring Boot, JSP, PL/SQL y Git.<br>
-**En mis proyectos:** Angular con señales, Three.js, WebGL, Web Workers y pruebas con Vitest.
+**En mis proyectos:** Angular con señales, Spring Boot con PostgreSQL, Three.js, WebGL, Web Workers y pruebas con Vitest y JUnit.
 
 ## ¿Hablamos?
 
